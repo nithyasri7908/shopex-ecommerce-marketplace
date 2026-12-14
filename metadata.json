@@ -1,0 +1,6 @@
+{
+  "name": "SHOPNEX",
+  "description": "Modern full-stack e-commerce platform featuring curated electronics, fashion, home appliances, accessories, and sports & fitness gear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
